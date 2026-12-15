@@ -21,6 +21,7 @@ repositories {
 	maven { url "https://maven.blamejared.com/" }
 	maven { url "https://modmaven.dev" }
 	maven { url "https://cursemaven.com" }
+	maven { url "https://api.modrinth.com/maven"; content { includeGroup "maven.modrinth" } }
 }
 
 dependencies {
@@ -39,6 +40,7 @@ dependencies {
 
     compileOnly "me.shedaniel:RoughlyEnoughItems-fabric:${project.rei_version}"
 	compileOnly "mezz.jei:jei-26.2-fabric:${project.jei_version}"
+	compileOnly("maven.modrinth:puzzles-lib:${project.puzzles_version}") { transitive = false }
 }
 
 processResources {
